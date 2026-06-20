@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Secundaria Técnica 13</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="img/icono/icono.svg" type="image/svg+xml">
+    <link rel="icon" href="img/icono/icono.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/icono/apple-touch-icon.png">
+    <meta name="theme-color" content="#4CAF50">
+</head>
+<body>
+    <header class="header">
+        <div class="contenedor contenido-header">
+            <div class="barra">
+                <div class="logo">
+                    <img src="img/icono/icono.png" alt="Logo Secundaria Técnica 13">
+                    <h1 class="nombre-sitio">
+                        Secundaria Técnica<span> 13</span>
+                    </h1>
+                </div>
+
+                <div class="contacto">
+                    <nav class="navegacion">
+                        <a class="link" href="index.html">Inicio</a>
+                        <a class="link" href="nosotros.html">Nosotros</a>
+                        <a class="link" href="actividades.html">Actividades</a>
+                        <a class="link" href="galeria.html">Galería</a>
+                        <a class="link" href="contacto.html">Contacto</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="slogan">
+                <h1>Contacta con Nosotros</h1>
+                <p>Estamos aquí para ayudarte</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Información de Contacto -->
+    <section class="contenedor mt-5">
+        <h2 class="text-center">Información de Contacto</h2>
+        <div class="grid-contacto-info">
+            <div class="contacto-card">
+                <div class="contacto-icon">📍</div>
+                <h3>Dirección</h3>
+                <p>Calle Principal #123<br>Colonia Centro<br>Ciudad, Estado, CP 00000</p>
+            </div>
+            <div class="contacto-card">
+                <div class="contacto-icon">📞</div>
+                <h3>Teléfono</h3>
+                <p>Oficina: (55) 1234-5678<br>Dirección: (55) 8765-4321<br>Lun - Vie: 7:00 AM - 3:00 PM</p>
+            </div>
+            <div class="contacto-card">
+                <div class="contacto-icon">✉️</div>
+                <h3>Correo Electrónico</h3>
+                <p>informes@secundaria13.edu.mx<br>direccion@secundaria13.edu.mx<br>Respuesta en 24-48 hrs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="formulario-contacto-section">
+        <div class="contenedor">
+            <h2 class="text-center">Envíanos un Mensaje</h2>
+            <p class="subtitle-section">Completa el formulario y nos pondremos en contacto contigo</p>
+            <form class="formulario-contacto">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre completo">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="(55) 1234-5678">
+                    </div>
+                    <div class="form-group">
+                        <label for="asunto">Asunto *</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="">Selecciona un asunto</option>
+                            <option value="informes">Informes de Inscripción</option>
+                            <option value="talleres">Información de Talleres</option>
+                            <option value="becas">Becas y Apoyos</option>
+                            <option value="eventos">Eventos y Actividades</option>
+                            <option value="quejas">Quejas y Sugerencias</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Horarios de Atención -->
+    <section class="contenedor mt-5 horarios-atencion">
+        <h2 class="text-center">Horarios de Atención</h2>
+        <div class="grid-horarios">
+            <div class="horario-card">
+                <h3>📚 Oficinas Administrativas</h3>
+                <p><strong>Lunes a Viernes:</strong> 7:00 AM - 3:00 PM</p>
+                <p><strong>Sábados:</strong> Cerrado</p>
+                <p><strong>Domingos:</strong> Cerrado</p>
+            </div>
+            <div class="horario-card">
+                <h3>🎓 Informes de Inscripción</h3>
+                <p><strong>Lunes a Viernes:</strong> 8:00 AM - 2:00 PM</p>
+                <p><strong>Periodo de inscripciones:</strong> Febrero - Marzo</p>
+                <p><strong>Cita previa recomendada</strong></p>
+            </div>
+            <div class="horario-card">
+                <h3>📞 Atención Telefónica</h3>
+                <p><strong>Lunes a Viernes:</strong> 8:00 AM - 2:30 PM</p>
+                <p><strong>Recesos:</strong> 10:30 AM - 11:00 AM</p>
+                <p><strong>Emergencias:</strong> Extensión 101</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa (Placeholder) -->
+    <section class="mapa-section">
+        <div class="contenedor">
+            <h2 class="text-center">Cómo Llegar</h2>
+            <div class="mapa-placeholder">
+                <div class="mapa-content">
+                    <h3>📍 Ubicación</h3>
+                    <p>Nos encontramos en una zona céntrica con fácil acceso en transporte público y automóvil.</p>
+                    <p><strong>Referencias:</strong></p>
+                    <ul>
+                        <li>A 2 cuadras del mercado municipal</li>
+                        <li>Cerca de la parada de autobús "Centro"</li>
+                        <li>Frente al parque principal</li>
+                    </ul>
+                    <p><strong>Transporte Público:</strong> Rutas 5, 12, 18, 25</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="contenedor mt-5 preguntas-frecuentes">
+        <h2 class="text-center">Preguntas Frecuentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <h4>¿Cuándo son las inscripciones?</h4>
+                <p>El periodo de inscripciones es de febrero a marzo de cada año. Se recomienda agendar cita con anticipación.</p>
+            </div>
+            <div class="faq-item">
+                <h4>¿Qué documentos necesito para inscribir a mi hijo/a?</h4>
+                <p>Certificado de primaria, acta de nacimiento, CURP, comprobante de domicilio, cartilla de vacunación y fotografías recientes.</p>
+            </div>
+            <div class="faq-item">
+                <h4>¿Ofrecen becas o apoyos económicos?</h4>
+                <p>Sí, contamos con programas de becas académicas, deportivas y de apoyo económico. Consulta requisitos en oficinas administrativas.</p>
+            </div>
+            <div class="faq-item">
+                <h4>¿Cuál es el costo de inscripción y colegiaturas?</h4>
+                <p>Al ser una escuela pública, no se cobran colegiaturas. Solo se solicita una cuota de inscripción voluntaria.</p>
+            </div>
+            <div class="faq-item">
+                <h4>¿Qué talleres técnicos ofrecen?</h4>
+                <p>Ofrecemos 15 talleres especializados: electrónica, computación, carpintería, gastronomía, mecánica, diseño de modas, entre otros.</p>
+            </div>
+            <div class="faq-item">
+                <h4>¿Tienen servicio de comedor?</h4>
+                <p>Sí, contamos con comedor escolar donde los estudiantes pueden llevar y consumir sus alimentos en un ambiente seguro.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-contacto-final">
+        <div class="contenedor">
+            <h2>¿Tienes más preguntas?</h2>
+            <p>Visítanos o llámanos, con gusto te atenderemos</p>
+            <div class="cta-buttons-contacto">
+                <a href="tel:5512345678" class="btn-cta-phone">📞 Llamar Ahora</a>
+                <a href="mailto:informes@secundaria13.edu.mx" class="btn-cta-email">✉️ Enviar Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-sec">
+        <div class="contenedor">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Secundaria Técnica 13</h3>
+                    <p>Formando líderes del mañana</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="actividades.html">Actividades</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+            </div>
+            <p class="copyright">© 2025 Secundaria Técnica 13. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
